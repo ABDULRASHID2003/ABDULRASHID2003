@@ -27,7 +27,7 @@ An AI-powered mobile application that identifies tomato plant diseases and provi
 [View Repository](https://github.com/ABDULRASHID2003/AI-BASED-TOMATO-DISEASE-DETECTION)
 
 ### 2. FNET Connect Finance
-A digital finance project focused on improving microfinance services and operations.
+A React and TypeScript frontend prototype for a microfinance platform, with customer-facing interfaces for savings information, account registration, loan enquiries, feedback, and contact. Backend services and real customer-data workflows are still under development.
 
 [View Repository](https://github.com/ABDULRASHID2003/fnet-connect-finance)
 
